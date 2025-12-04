@@ -1,0 +1,8 @@
+.image-wrapper {
+    resize: both;
+    overflow: hidden;
+    width: 960px;
+    height: 540px;
+    border: 1px solid black;
+    box-sizing: content-box;
+}
