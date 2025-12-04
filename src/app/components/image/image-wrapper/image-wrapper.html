@@ -1,0 +1,8 @@
+<p>Test</p>
+<div class="image-wrapper"
+    #container
+    (pointerdown)="onContainerPointerDown()"
+    (pointerup)="onContainerPointerUp($event)"
+    (contextmenu)="onContextWindow($event)">
+    <app-inner-image></app-inner-image>
+</div>

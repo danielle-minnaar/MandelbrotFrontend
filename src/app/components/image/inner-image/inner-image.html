@@ -1,0 +1,6 @@
+@if (imageUrl$ | async; as imageUrl){
+    <img class="inner-image" [src]="imageUrl">
+} @else {
+    <p>No Image Yet.</p>
+}
+
