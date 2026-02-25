@@ -1,59 +1,63 @@
-# Mandelbrot
+# Introduction 
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.1.
+This project creates a simple interface for generating images of the Mandelbrot fractal.
+The purpose of the project is to be used as a mathematical teaching aid.
+Additionally it is meant to demonstrate the coding ability of its author: Danielle Minnaar.
 
-## Development server
+# Getting Started
 
-To start a local development server, run:
+1.  Prerequisites:
+    The backend server of this project is run on ASP.NET Core 9.0.
+    Ensure you have installed version 9.0.10+ of the SDK from: https://dotnet.microsoft.com/en-us/download/dotnet/9.0.
 
-```bash
-ng serve
-```
+    The frontend needs npm 10.9+.
+    Ensure you have installed the correct version from: https://www.npmjs.com/package/npm.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+2.  Installation:
+    The backend server can be found at: https://github.com/danielle-minnaar/mandelbrot-backend.
+    To install on commandline:
+    `git clone https://github.com/danielle-minnaar/mandelbrot-backend.git`
+    `cd mandelbrot-backend`
+    `dotnet restore`
+    `cd ..`
+    
+    The frontend application can be found at: https://github.com/danielle-minnaar/mandelbrot-frontend
+    To install on commandline:
+    `git clone https://github.com/danielle-minnaar/mandelbrot-frontend`
+    `cd mandelbrot-frontend`
+    `npm install --force`
+    `cd ..`
 
-## Code scaffolding
+# Build and Run
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Activate the backend server on commandline:
+    Check that you are in the correct directory:
+    `pwd`
+    Should return something like:
+    `C:/Users/CurrentUser/YourDirectory/mandelbrot-backend`
+    Once you are in the correct directory:
+    `dotnet run`
 
-```bash
-ng generate component component-name
-```
+Activate the frontend application on commandline:
+    Check that you are in the correct directory:
+    `pwd`
+    Should return something like:
+    `C:/Users/CurrentUser/YourDirectory/mandelbrot-frontend`
+    Once you are in the correct directory:
+    `npm start`
+    `o`
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+This should open the browser on the correct page:
+    ![alt text](start-screen.png)
 
-```bash
-ng generate --help
-```
+# Contribute
 
-## Building
+If you are a capgemini employee and I have asked you to look at my code, first of all thank you for taking the time to help me. If you spot any bugs or have any comments to improve the code, please send me a message on teams or create a comment here: https://dev.azure.com/nl-csd-microsoft/Full%20Stack%20Stream/_git/minnaar-feedback?path=%2F&version=GBdev&_a=contents.
 
-To build the project run:
+If you would like to modify the code in any way I recommend that you create your own branch.
 
-```bash
-ng build
-```
+# License
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Copyright (c) Danielle Minnaar. All rights reserved.
 
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Licensed under the [MIT](LICENSE) license.
